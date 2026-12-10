@@ -25,3 +25,20 @@
   [headers.values]
     Content-Security-Policy = "frame-ancestors *"
 #TODO: set this just for the static pages that need to be embedded
+# The drone data catalog was reorganized: data/drone is now a landing page, with the single-mission
+# catalog at data/drone/single-mission and the composite catalog at data/drone/composites. Redirect
+# the old URLs so existing links keep working.
+[[redirects]]
+  from = "/data/drone/mission-details/*"
+  to = "/data/drone/single-mission/mission-details/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/data/drone-composites/*"
+  to = "/data/drone/composites/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/data/drone-composites"
+  to = "/data/drone/composites/"
+  status = 301

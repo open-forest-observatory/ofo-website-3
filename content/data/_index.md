@@ -18,9 +18,9 @@ banner:
 
 ## [<i class="fa-regular fa-images"></i> **Drone-derived data**](drone/)
 
-We host a large database of 600 drone-based forest imagery acquisitions, including raw images and downstream products such as orthomosaics, canopy height models, and individual tree detections. The data can be browsed in our [web map](/data/drone/) or accessed programmatically using HTTP or S3 ([details here](https://zenodo.org/records/23402904)).
+We host a large database of 600 drone-based forest imagery acquisitions, including raw images and downstream products such as orthomosaics, canopy height models, and individual tree detections. The data can be browsed in our [web catalog](/data/drone/) or accessed programmatically using HTTP or S3 ([details here](https://zenodo.org/records/23402904)).
 
-In addition the catalog of individual drone collects linked above, we also have a collection of [composite datasets](drone-composites/), derived from oblique and nadir drone collects processed together, that are particularly well suited for tree species classification due to the multiple views of each tree from many angles.
+In addition the catalog of individual drone collects linked above, we also have a collection of [composite datasets](drone/composites/), derived from oblique and nadir drone collects processed together, that are particularly well suited for tree species classification due to the multiple views of each tree from many angles.
 
 
 ## [<i class="fa-solid fa-tree"></i> **Ground reference data**](ground-ref/)
