@@ -21,7 +21,7 @@ The Open Forest Observatory drone-derived data catalog contains many forest imag
 This catalog contains our highest-quality data and includes tree species predictions. Each record consists of a pair of overlapping drone missions flown at different altitudes and with different camera pitches (high donward-facing, and low oblique) and processed together. The multiple views of each tree from many angles make these datasets particularly well suited for tree species classification.
 
 
-## [<i class="fa-regular fa-image"></i> **Single-mission catalog**](/data/drone/single-mission/)
+## [<i class="fa-solid fa-image"></i> **Single-mission catalog**](/data/drone/single-mission/)
 
 Individual drone missions, including the individual missions that comprise the composite missions described above, as well as missions that were not flown as part of a pair.
 
