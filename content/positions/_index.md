@@ -11,27 +11,15 @@ banner:
 
 ---
 
-Come work with us! We expect to announce several positions in late November 2026. The positions would sit in the [Forest Change Analysis Lab](https://focal-lab.org) (FOCAL) at UC Davis, led by Dr. Derek Young. To stay informed, join our [mailing list](/about/#mailing-list), or simply [contact us](/about/#contact-us) to express interest.
+Come work with us! 
 
-## Expected positions
+## Currently open positions
 
 ### 3D forest modeling data scientist(s)
 
-Bachelor's, Master's, or PhD-level research scientist (responsibilities tailored to expertise).
+Details on [Forest Change Analysis Lab website](https://focal-lab.org/positions/geospatial-data-scientist/).
 
-Likely areas of focus include:
-
-- Develop tools for 3D forest reconstruction from drone and ground imagery ([summary](https://focal-lab.org/current-research/understory-forest-mapping/))
-  - Translate raw imagery-based computer vision class segmentations (e.g., tree, log, shrub) onto mesh models using [Geograypher](https://github.com/open-forest-observatory/geograypher)
-  - Evaluate reconstructions against ground-truth data from traditional forest inventory plots
-  - Summarize semantic mesh models into forest management-relevant datasets including individual tree locations, species, and sizes
-  - Evaluate potential accuracy tradeoffs of using semantic point clouds rather than semantic meshes
-  - Evaluate NeRF and Gaussian splatting for under-canopy 3D reconstruction, as alternatives to traditional photogrammetry
-- Develop and evaluate methods for co-registering co-located geospatial datasets from different dates and/or modalities (e.g, drone and ground-based imagery)
-- Develop internal data processing pipelines for generating [OFO data products](/data/) using Argo Workflows on Kubernetes ([example](https://ofo-argo-docs.netlify.app/))
-- Improve software documentation and OFO [data processing tutorials](https://docs.openforestobservatory.org/tutorials/) for the broader community
-- Test and optimize computer vision-based methods for tree detection and species classification from orthomosaics, canopy height models, and raw drone imagery
-- Assist in curating existing and incoming drone and ground-based datasets for inclusion in the [OFO data catalog](/data/)
+## Expected future positions
 
 ### Data and field logistics manager
 
