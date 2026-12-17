@@ -14,7 +14,7 @@ banner:
 
 ---
 
-The Open Forest Observatory drone-derived data catalog contains raw images and downstream products such as orthomosaics, canopy height models, and individual tree detections. The data can be accessed via the web catalog (links below) or programmatically using HTTP or S3 ([details here](https://zenodo.org/records/23402904)). There are two primary drone dataset types.
+The Open Forest Observatory drone-derived data catalog contains raw images and downstream products such as orthomosaics, canopy height models, and individual tree detections. The data can be accessed via the web catalog (links below) or programmatically using HTTP or S3 ([details here](https://doi.org/10.5281/zenodo.20835532)). There are two primary drone dataset types.
 
 ## [<i class="fa-solid fa-images"></i> **Composite-mission catalog**](/data/drone/composites/)
 

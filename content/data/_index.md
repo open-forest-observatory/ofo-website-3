@@ -18,7 +18,7 @@ banner:
 
 ## [<i class="fa-regular fa-images"></i> **Drone-derived data**](drone/)
 
-Drone-based forest imagery acquisitions, including raw images and downstream products such as orthomosaics, canopy height models, and individual tree detections. The data can be browsed in our [web catalog](/data/drone/) or accessed programmatically using HTTP or S3 ([details here](https://zenodo.org/records/23402904)).
+Drone-based forest imagery acquisitions, including raw images and downstream products such as orthomosaics, canopy height models, and individual tree detections. The data can be browsed in our [web catalog](/data/drone/) or accessed programmatically using HTTP or S3 ([details here](https://doi.org/10.5281/zenodo.20835532)).
 
 
 ## [<i class="fa-solid fa-tree"></i> **Ground reference data**](ground-ref/)
